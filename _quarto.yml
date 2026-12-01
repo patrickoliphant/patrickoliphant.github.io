@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs        # GitHub Pages serves the site from this folder
+  resources:
+    - google92e127f77543404e.html   # Google Search Console verification file
   render:
     - index.qmd           # one page, modeled on prateekmahajan.com; research.qmd and cv.qmd are not used
 
