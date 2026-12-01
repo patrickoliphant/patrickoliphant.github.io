@@ -4,7 +4,7 @@ description: "Patrick Oliphant, PhD candidate in finance at the University of Ke
 ---
 
 ::: {.header-row}
-![](patrick-oliphant.jpg){.headshot fig-alt="Patrick Oliphant, PhD candidate in finance, University of Kentucky"}
+![](patrick-oliphant-university-headshot.jpg){.headshot fig-alt="Patrick Oliphant, PhD candidate in finance, University of Kentucky"}
 
 ::: {.header-text}
 [Patrick Oliphant]{.site-name}
