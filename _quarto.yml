@@ -6,6 +6,12 @@ project:
 
 website:
   title: "Patrick Oliphant"
+  site-url: https://patrickoliphant.github.io   # makes Quarto write sitemap.xml and robots.txt
+  description: "Patrick Oliphant, PhD candidate in finance at the University of Kentucky. Research on municipal bonds, partisan investing, finfluencers, copy trading and prediction markets."
+  image: photo.jpg
+  favicon: photo.jpg
+  open-graph: true
+  twitter-card: true
 
 format:
   html:
@@ -13,3 +19,4 @@ format:
     toc: false
     page-layout: article
     css: styles.css
+    include-in-header: seo-head.html

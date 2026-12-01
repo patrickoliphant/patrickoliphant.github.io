@@ -1,5 +1,6 @@
 ---
-pagetitle: "Patrick Oliphant"
+pagetitle: "Finance PhD Candidate, University of Kentucky"
+description: "Patrick Oliphant, PhD candidate in finance at the University of Kentucky. Working papers on partisan investing in municipal bond funds, finfluencers and retail option trading, and copy trading on Polymarket."
 ---
 
 ::: {.header-row}
